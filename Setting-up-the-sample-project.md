@@ -2,7 +2,7 @@
 
 Start by cloning the repo down to your computer
 
-<img src="https://help.github.com/assets/images/help/repository/clone_in_mac.jpg" alt="Git Clone" width="300px"/>
+<img src="https://help.github.com/assets/images/help/repository/remotes-url.png" alt="Git Clone" width="300px"/>
 
 # Set Up
 
@@ -16,11 +16,15 @@ Create a new AndroidStudio Project and follow the default wizzard.
 <img src="https://github.com/kalemontes/OIDCAndroidLib/wiki/images/SetUpSample3.PNG" alt="AndroidStudio Wizard Start Activity" width="600px"/>
 
 ## Set project modules
-Open the project modules settings from the contextual menu or using the `Ctrl + Alt + Maj + S` shortcut.
+I think that the easiest way to set the modules is by moving the cloned repo to the project location. You can also start by creating the project then cloning directly to the project location.
+
+<img src="https://github.com/kalemontes/OIDCAndroidLib/wiki/images/SetUpSample4_1.PNG" alt="Project Directory Structure showing the moved repo" width="200px"/>
+
+Next, open the project modules settings from the contextual menu or using the `Ctrl + Alt + Maj + S` shortcut.
 
 <img src="https://github.com/kalemontes/OIDCAndroidLib/wiki/images/SetUpSample4.PNG" alt="AndroidStudio Module Settings" width="600px"/>
 
-Fist, remove de default app module as we only want the project container settings.
+Remove de default app module as we only want the project container settings.
 
 <img src="https://github.com/kalemontes/OIDCAndroidLib/wiki/images/SetUpSample5.PNG" alt="AndroidStudio Project Structure Properties" width="600px"/>
 
@@ -36,6 +40,10 @@ Check the oidclib dependencie on the oidlib-sample module
 <img src="https://github.com/kalemontes/OIDCAndroidLib/wiki/images/SetUpSample8.PNG" alt="AndroidStudio Project Structure Dependencies" width="600px"/>
 
 Click "OK" and Wait for gradle sync
+
+Your settings.gradle should look like 
+
+<img src="https://github.com/kalemontes/OIDCAndroidLib/wiki/images/SetUpSample8_1.PNG" alt="Generated settings.gradle file" width="600px"/>
 
 ## Build 
 Build and Run, you are ready to go!
