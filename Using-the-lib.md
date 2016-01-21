@@ -15,7 +15,7 @@ You should provide your own account type identifier. Copy the [res/values/identi
 
 You can also provide the label that will be display when user access to the accounts settings. Change the value of `account_authenticator_label` string, for instance `<string name="account_authenticator_label">My Android App</string>`.
 
-Finally you can also change the logo that will be display when user access to the account settings be providing the following drawables : `ic_account_authenticator.png` and `ic_small_account_authenticator.png` in your app module.
+Finally you can also change the logo that will be display when user access to the account settings be providing the following drawables : [res/drawable*/ic_account_authenticator.png](https://github.com/kalemontes/OIDCAndroidLib/blob/master/oidclib/src/main/res/drawable-mdpi/ic_account_authenticator.png) and [res/drawable*/ic_small_account_authenticator.png](https://github.com/kalemontes/OIDCAndroidLib/blob/master/oidclib/src/main/res/drawable-mdpi/ic_small_account_authenticator.png) in your app module.
 
 > Note : If the ressources mention above are not provided, the default values will be used.
 
